@@ -1,6 +1,6 @@
 # Game Support
 
-[简体中文](游戏支持.md) | English
+[简体中文](游戏支持) | English
 
 ## Questions
 
