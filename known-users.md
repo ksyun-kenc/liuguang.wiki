@@ -6,7 +6,7 @@ If you'd like to see your project/company included:
 
 - Submit an issue with label 'documentation' on <https://github.com/ksyun-kenc/liuguang/issues>
 
-- Email me(zhengming[AT]kingsoft[DOT]com) with your **business** account, incuding the URL of your issue.
+- Email me(umu618[AT]hotmail[DOT]com) with your **business** account, incuding the URL of your issue.
 
 eg:
 
